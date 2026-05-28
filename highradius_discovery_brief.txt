@@ -1,0 +1,144 @@
+SALES DISCOVERY BRIEF
+Company: HighRadius
+==================================================
+
+# PRE-CALL DISCOVERY BRIEF
+## HighRadius Corporation
+
+---
+
+## 1. COMPANY OVERVIEW
+
+**What They Do:**
+HighRadius is a leading SaaS provider of autonomous financial software solutions, specializing in accounts receivable (AR) automation, order-to-cash (O2C) optimization, and cash application technology. They serve mid-market to enterprise organizations.
+
+**Industry & Market Position:**
+- **Sector:** Financial Operations Software (FinOps/CFO Tech)
+- **Market Position:** Category leader in AR automation and autonomous cash application
+- **Size:** Mid-cap SaaS company (~$500M+ in valuation); 500-1,000+ employees
+- **Growth Stage:** Mature/High-growth; expanding internationally and into adjacent finance functions
+
+**Key Markets:**
+- Finance operations (AR, collections, billing)
+- Enterprise resource planning (ERP) adjacent
+- Global 2000 enterprises and mid-market companies
+- Vertical focus: CPG, Manufacturing, Healthcare, Professional Services, Technology
+
+---
+
+## 2. LIKELY PAIN POINTS
+
+### Primary Operational Challenges:
+
+1. **Manual AR & Collections Processes**
+   - Heavy reliance on spreadsheets and legacy ERP systems
+   - High touch collections requiring significant FTE investment
+   - Slow cash application and reconciliation cycles (3-5 days typical)
+   - Limited visibility into open invoices and customer payment status
+
+2. **Cash Flow & Working Capital Pressure**
+   - Extended Days Sales Outstanding (DSO) (60+ days industry average)
+   - Difficulty forecasting cash position and predicting collections
+   - Late payment visibility causes CFO blind spots
+   - Lost early payment discounts due to manual invoice matching
+
+3. **Regulatory & Compliance Risk**
+   - ASC 606 revenue recognition compliance complexity
+   - Audit trail and SOX requirements for financial documentation
+   - Multi-entity, multi-currency reconciliation challenges
+   - Increasing payment regulation requirements (e-invoicing mandates in EU, etc.)
+
+4. **Scalability & Integration Constraints**
+   - AR teams unable to scale with revenue growth
+   - Poor integration between ERP, billing, and customer systems
+   - Customer onboarding delays due to manual payment setup
+   - Difficulty supporting new geographies or business units
+
+5. **Customer Experience & Retention**
+   - Poor payment experience driving customer friction
+   - Limited self-service payment portal capabilities
+   - Slow dispute resolution impacting customer relationships
+   - Inability to offer early payment discounts or flexible payment options
+
+---
+
+## 3. STRATEGIC PRIORITIES
+
+**Most Likely Current Focus:**
+
+- **Working Capital Optimization** – Reducing DSO and improving cash velocity
+- **Finance Process Automation** – Reducing manual effort and FTE dependency
+- **Digital-First Customer Experience** – Modern payment and portal capabilities
+- **Data-Driven Collections** – AI/ML-enabled prioritization and predictive insights
+- **Global Expansion** – Supporting multi-entity, multi-currency, multi-compliance environments
+- **System Modernization** – Moving away from legacy ERP-dependent processes
+
+---
+
+## 4. DISCOVERY QUESTIONS
+
+### **Business & Strategic Questions:**
+
+1. **"Walk me through your current order-to-cash cycle. Where do you see the biggest bottlenecks or manual touch points causing delays in collections or cash application?"**
+   - *Purpose: Understand operational friction and quantify impact*
+
+2. **"What's your current Days Sales Outstanding (DSO), and what's your target? What's driving the gap, and how is that impacting your working capital?"**
+   - *Purpose: Establish baseline, business impact, and urgency*
+
+### **Operational & Technical Questions:**
+
+3. **"How integrated are your billing, ERP, and payments systems today? Are customers able to pay through multiple channels, and how much manual reconciliation happens on the backend?"**
+   - *Purpose: Assess technical debt, integration complexity, and manual effort*
+
+4. **"Talk me through your biggest collections challenges—are you struggling with visibility into what customers owe, dispute resolution speed, or something else entirely?"**
+   - *Purpose: Understand pain point specificity and decision criteria*
+
+### **Strategic/Vision Question:**
+
+5. **"Ideally, where would you like your AR and collections function to be in 12-24 months? What would success look like—is it faster collections, lower costs, better customer experience, or something else?"**
+   - *Purpose: Align on desired outcomes and establish value anchor*
+
+---
+
+## 5. SUCCESS METRICS THEY LIKELY CARE ABOUT
+
+**Financial KPIs:**
+- Days Sales Outstanding (DSO) – target: 10-20% reduction
+- Cash Conversion Cycle (CCC)
+- Costs per invoice processed / cost per dollar collected
+- Early payment discount capture rate
+
+**Operational KPIs:**
+- % of invoices auto-matched and auto-applied (cash application rate)
+- Time to resolve customer disputes (SLA)
+- FTE reduction / productivity improvement
+- Collections team capacity vs. invoice volume growth
+
+**Strategic KPIs:**
+- Customer payment experience NPS/satisfaction
+- Customer retention and churn rate
+- Revenue growth without proportional AR team growth
+- Audit readiness and compliance exception rates
+
+**Data & Risk KPIs:**
+- Revenue recognition accuracy and audit findings
+- Bad debt write-off rate
+- Cash flow forecast accuracy
+- Payment fraud detection rate
+
+---
+
+## 6. COMPETITIVE LANDSCAPE
+
+### **Key Competitors:**
+
+| Competitor | Positioning | Strengths | Weaknesses (Positioning Opportunity) |
+|---|---|---|---|
+| **Stripe Billing / Stripe Invoicing** | Modern, simple, API-first | Developer-friendly, international payments | Limited AR/collections-specific features; smaller enterprise focus |
+| **SAP Ariba** | Large ERP-adjacent ecosystem | Deep ERP integration, compliance | Complex, expensive, slow implementation; legacy feel |
+| **Esri (FICO) Falcon** | Collections AI/analytics | Predictive insights | Narrow focus (collections only); requires heavy data science setup |
+| **Tungsten Network (ex-Tradeshift)** | Network/B2B payments focus | Payment network effects | Less focused on AR automation; SMB-oriented |
+| **In-house / ERP-native** | Perceived control/integration | Built into existing system | Manual, inflexible, limits innovation; resource-heavy |
+
+### **HighRadius Positioning Strength:**
+- **Category Leader**: Purpose-built AR/O2C automation (not
